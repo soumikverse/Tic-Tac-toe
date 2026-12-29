@@ -63,13 +63,6 @@ node tests/test-engine.js
 
 The test suite verifies win/draw detection, immediate win/block logic, and **exhaustively checks** that the unbeatable computer never loses as either `X` or `O`.
 
-## Deploy to GitHub Pages
-
-1. Push this folder to a public GitHub repository named `tic-tac-toe`.
-2. Go to **Settings → Pages**.
-3. Under **Source**, choose **Deploy from a branch**, select `main` and `/ (root)`, then click **Save**.
-4. Your live game will be available at `https://<your-username>.github.io/tic-tac-toe/`.
-
 ## License
 
 Released under the [MIT License](LICENSE).
