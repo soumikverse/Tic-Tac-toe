@@ -1,8 +1,7 @@
-Tic-Tac-Toe
-
+_**Tic-Tac-Toe**_
 A clean, responsive Tic-Tac-Toe web game built with pure HTML, CSS, and JavaScript — featuring an unbeatable Minimax computer opponent (with alpha-beta pruning), multiple difficulty levels, local 2-player mode, scoreboard, match history, light/dark themes, and smooth animations.
 
-Features
+**Features**
 Unbeatable Computer (Minimax + Alpha-Beta Pruning) — Mathematically impossible to beat, verified by an exhaustive unit test suite.
 3 Difficulty Levels
 Easy: Picks valid random moves.
