@@ -65,4 +65,4 @@ The test suite verifies win/draw detection, immediate win/block logic, and **exh
 
 ## License
 
-Released under the [MIT License](LICENSE).
+Released under the [MIT License](https://github.com/soumikverse/Tic-Tac-toe/blob/main/MIT%20License).
