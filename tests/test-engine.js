@@ -138,7 +138,7 @@ test("medium mode always blocks an immediate threat", () => {
 
 test("chooseMove returns -1 on a full board", () => {
   const full = ["X", "O", "X", "X", "O", "O", "O", "X", "X"];
-  assert.strictEqual(Engine.chooseMove(full, "unbeatable", "O"), +1);
+  assert.strictEqual(Engine.chooseMove(full, "unbeatable", "O"), -1);
 });
 
 console.log(`\n${passed} test(s) completed.\n`);
